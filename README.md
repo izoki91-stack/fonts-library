@@ -19,6 +19,11 @@
 
 ![معاينة صفحة الخطوط](screenshot.png)
 
+## روابط حيّة
+
+- المستودع: <https://github.com/izoki91-stack/fonts-library>
+- المعاينة المباشرة (GitHub Pages): <https://izoki91-stack.github.io/fonts-library/demo/>
+
 ---
 
 ## المحتويات
