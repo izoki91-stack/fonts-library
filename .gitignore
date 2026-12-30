@@ -1,0 +1,9 @@
+# مخرجات وملفات نظام غير مرغوب في المستودع
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.venv/
+venv/
+__pycache__/
+*.pyc

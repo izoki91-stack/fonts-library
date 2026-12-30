@@ -1,0 +1,292 @@
+/* =====================================================================
+   مكتبة الخطوط المفتوحة — Open Fonts Library
+   ---------------------------------------------------------------------
+   كل الخطوط في هذه المكتبة مرخّصة برخصة SIL Open Font License 1.1
+   (راجع مجلد licenses/ لترخيص كل خط على حدة).
+
+   طريقة الربط في مشروعك:
+     <link rel="stylesheet" href="css/fonts.css">
+   أو من الاستيراد:
+     @import url("css/fonts.css");
+   ===================================================================== */
+
+/* ── متغيرات الأسر النصية (اختياري) ─────────────────────────────── */
+:root {
+  --font-amiri:          "Amiri", serif;
+  --font-cairo:          "Cairo", sans-serif;
+  --font-tajawal:        "Tajawal", sans-serif;
+  --font-almarai:        "Almarai", sans-serif;
+  --font-noto-naskh:     "Noto Naskh Arabic", serif;
+  --font-noto-kufi:      "Noto Kufi Arabic", sans-serif;
+  --font-reem-kufi:      "Reem Kufi", sans-serif;
+  --font-scheherazade:   "Scheherazade New", serif;
+  --font-harmattan:      "Harmattan", sans-serif;
+  --font-mada:           "Mada", sans-serif;
+  --font-changa:         "Changa", sans-serif;
+  --font-el-messiri:     "El Messiri", sans-serif;
+  --font-markazi:        "Markazi Text", serif;
+  --font-vazirmatn:      "Vazirmatn", sans-serif;
+  --font-lalezar:        "Lalezar", display;
+  --font-inter:          "Inter", sans-serif;
+  --font-montserrat:     "Montserrat", sans-serif;
+  --font-poppins:        "Poppins", sans-serif;
+  --font-open-sans:      "Open Sans", sans-serif;
+}
+
+/* نطاق الأحرف المشترك: لاتيني + عربي + تمديدات العرض العربية */
+/* عدّل هذا النطاق إن أردت تحميل الخطوط عند الحاجة فقط */
+/* unicode-range: U+0000-00FF, U+2000-206F, U+0600-06FF, U+0750-077F,
+   U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200D; */
+
+/* =====================================================================
+   الخطوط العربية
+   ===================================================================== */
+
+@font-face {
+  font-family: "Amiri";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/amiri/Amiri-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Amiri";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/amiri/Amiri-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Cairo";
+  font-style: normal;
+  font-weight: 200 1000;
+  font-display: swap;
+  src: url("../fonts/cairo/Cairo[slnt,wght].ttf") format("truetype-variations"),
+       url("../fonts/cairo/Cairo[slnt,wght].ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Tajawal";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/tajawal/Tajawal-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Tajawal";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/tajawal/Tajawal-Medium.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Tajawal";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/tajawal/Tajawal-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Almarai";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/almarai/Almarai-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Almarai";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/almarai/Almarai-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Noto Naskh Arabic";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/noto-naskh-arabic/NotoNaskhArabic[wght].ttf") format("truetype-variations"),
+       url("../fonts/noto-naskh-arabic/NotoNaskhArabic[wght].ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Noto Kufi Arabic";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/noto-kufi-arabic/NotoKufiArabic[wght].ttf") format("truetype-variations"),
+       url("../fonts/noto-kufi-arabic/NotoKufiArabic[wght].ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Reem Kufi";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/reem-kufi/ReemKufi[wght].ttf") format("truetype-variations"),
+       url("../fonts/reem-kufi/ReemKufi[wght].ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Scheherazade New";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/scheherazade-new/ScheherazadeNew-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Scheherazade New";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/scheherazade-new/ScheherazadeNew-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Harmattan";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/harmattan/Harmattan-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Harmattan";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/harmattan/Harmattan-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Mada";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("../fonts/mada/Mada[wght].ttf") format("truetype-variations"),
+       url("../fonts/mada/Mada[wght].ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Changa";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("../fonts/changa/Changa[wght].ttf") format("truetype-variations"),
+       url("../fonts/changa/Changa[wght].ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "El Messiri";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/el-messiri/ElMessiri[wght].ttf") format("truetype-variations"),
+       url("../fonts/el-messiri/ElMessiri[wght].ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Markazi Text";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/markazi-text/MarkaziText[wght].ttf") format("truetype-variations"),
+       url("../fonts/markazi-text/MarkaziText[wght].ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/vazirmatn/Vazirmatn[wght].ttf") format("truetype-variations"),
+       url("../fonts/vazirmatn/Vazirmatn[wght].ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Lalezar";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/lalezar/Lalezar-Regular.ttf") format("truetype");
+}
+
+/* =====================================================================
+   الخطوط اللاتينية
+   ===================================================================== */
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/inter/Inter[opsz,wght].ttf") format("truetype-variations"),
+       url("../fonts/inter/Inter[opsz,wght].ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/montserrat/Montserrat[wght].ttf") format("truetype-variations"),
+       url("../fonts/montserrat/Montserrat[wght].ttf") format("truetype");
+}
+@font-face {
+  font-family: "Montserrat";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/montserrat/Montserrat-Italic[wght].ttf") format("truetype-variations"),
+       url("../fonts/montserrat/Montserrat-Italic[wght].ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/poppins/Poppins-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/poppins/Poppins-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url("../fonts/open-sans/OpenSans[wdth,wght].ttf") format("truetype-variations"),
+       url("../fonts/open-sans/OpenSans[wdth,wght].ttf") format("truetype");
+}
+
+/* =====================================================================
+   أصناف مساعدة جاهزة: .font-<الاسم>
+   مثال: <p class="font-cairo">نص عربي</p>
+   ===================================================================== */
+.font-amiri        { font-family: "Amiri", serif; }
+.font-cairo        { font-family: "Cairo", sans-serif; }
+.font-tajawal      { font-family: "Tajawal", sans-serif; }
+.font-almarai      { font-family: "Almarai", sans-serif; }
+.font-noto-naskh   { font-family: "Noto Naskh Arabic", serif; }
+.font-noto-kufi    { font-family: "Noto Kufi Arabic", sans-serif; }
+.font-reem-kufi    { font-family: "Reem Kufi", sans-serif; }
+.font-scheherazade { font-family: "Scheherazade New", serif; }
+.font-harmattan    { font-family: "Harmattan", sans-serif; }
+.font-mada         { font-family: "Mada", sans-serif; }
+.font-changa       { font-family: "Changa", sans-serif; }
+.font-el-messiri   { font-family: "El Messiri", sans-serif; }
+.font-markazi      { font-family: "Markazi Text", serif; }
+.font-vazirmatn    { font-family: "Vazirmatn", sans-serif; }
+.font-lalezar      { font-family: "Lalezar", display; }
+.font-inter        { font-family: "Inter", sans-serif; }
+.font-montserrat   { font-family: "Montserrat", sans-serif; }
+.font-poppins      { font-family: "Poppins", sans-serif; }
+.font-open-sans    { font-family: "Open Sans", sans-serif; }
